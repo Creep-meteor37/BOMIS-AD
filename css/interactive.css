@@ -1,0 +1,297 @@
+.playful-section {
+  padding-block: clamp(3.5rem, 7vw, 5rem);
+  background: var(--ivory-warm);
+}
+
+.playful-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  margin-top: 26px;
+}
+
+.playful-card {
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.playful-card .button-light {
+  background: var(--orange);
+  color: var(--black);
+}
+
+.playful-card h2 {
+  font-size: 2.15rem;
+}
+
+.playful-card p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.capsule-result {
+  min-height: 106px;
+  margin: 18px 0 0;
+  padding: 18px;
+  border-left: 3px solid var(--orange);
+  background: var(--ivory);
+  opacity: 0.72;
+}
+
+.capsule-result.is-open {
+  animation: capsule-pop 0.32s ease-out forwards;
+}
+
+.capsule-result p {
+  margin-bottom: 8px;
+  color: var(--ink);
+  font: 500 1.12rem / 1.4 var(--serif);
+}
+
+.capsule-result a {
+  color: var(--burgundy);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.capsule-result .capsule-category {
+  margin: 0 0 6px;
+  color: var(--orange-ink);
+  font: 700 0.64rem / 1.4 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.interest-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.interest-choice {
+  min-height: 56px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--burgundy);
+  font: 600 0.74rem / 1.4 var(--sans);
+  cursor: pointer;
+}
+
+.interest-choice[aria-pressed="true"] {
+  border-color: var(--orange);
+  background: var(--orange);
+  color: var(--black);
+}
+
+.trail-output {
+  padding-left: 24px;
+}
+
+.trail-output li {
+  padding: 5px 0;
+  color: var(--muted);
+}
+
+.trail-output-context {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.trail-output a {
+  color: var(--burgundy);
+  font-weight: 600;
+}
+
+.trail-status {
+  min-height: 1.5em;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.postcard-section {
+  margin-top: 70px;
+  border-top: 2px solid var(--orange);
+  padding: clamp(22px, 4vw, 34px);
+  background: var(--ivory-warm);
+  color: var(--ink);
+}
+
+.postcard-section h2 {
+  color: var(--burgundy);
+  font-size: 2.2rem;
+}
+
+.postcard-section > p {
+  color: var(--muted);
+}
+
+.postcard-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 760px;
+  margin: 20px 0;
+}
+
+.postcard-controls label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--burgundy);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.postcard-controls select,
+.postcard-controls input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--gold);
+  padding: 10px 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 0.86rem / 1.4 var(--sans);
+}
+
+.postcard-hint {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 0.76rem !important;
+}
+
+.postcard-canvas {
+  display: block;
+  width: min(100%, 720px);
+  height: auto;
+  margin: 20px 0;
+  border: 1px solid var(--line);
+  background: var(--ivory);
+}
+
+.postcard-status {
+  min-height: 1.5em;
+  color: var(--orange-ink);
+  font-size: 0.8rem;
+}
+
+@keyframes capsule-pop {
+  from {
+    transform: translateY(7px);
+    opacity: 0.45;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 720px) {
+  .playful-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .playful-card {
+    padding: 22px;
+  }
+
+  .interest-list,
+  .postcard-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  .playful-card {
+    padding: 18px;
+  }
+
+  .postcard-section {
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capsule-result.is-open {
+    animation: none;
+  }
+}
+.postcard-section .button-outline-light {
+  border-color: var(--orange);
+  background: var(--orange);
+  color: var(--black);
+}
+
+/* Keep the expanded trail chooser compact on touch screens. */
+@media (max-width: 720px) {
+  .interest-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .interest-choice {
+    min-height: 64px;
+  }
+}
+
+@media (max-width: 380px) {
+  .interest-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+/* Homepage Instagram invitation */
+.curiosity-social {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+
+.curiosity-social-copy {
+  max-width: 560px;
+}
+
+.curiosity-social-copy .eyebrow {
+  margin-bottom: 8px;
+}
+
+.curiosity-social-copy h3 {
+  margin-bottom: 6px;
+  color: var(--burgundy);
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.7vw, 2rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.curiosity-social-copy p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.curiosity-social-link {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 720px) {
+  .curiosity-social {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .curiosity-social-link {
+    width: 100%;
+  }
+}

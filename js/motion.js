@@ -1,0 +1,1 @@
+(()=>{const media=matchMedia("(prefers-reduced-motion: reduce)");document.documentElement.classList.toggle("reduce-motion",media.matches);media.addEventListener?.("change",e=>document.documentElement.classList.toggle("reduce-motion",e.matches))})();

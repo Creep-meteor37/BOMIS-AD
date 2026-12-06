@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light;
+
+  /* Core BOMIS palette */
+  --burgundy: #4b1725;
+  --deep: #32101b;
+  --orange: #f15a29;
+  --orange-ink: #963f22;
+  --orange-light: #e7a66c;
+  --black: #100b09;
+  --ivory: #f7f3eb;
+  --ivory-warm: #f4eee4;
+  --paper: #fffdf9;
+  --gold: #c4a36b;
+
+  /* Reading colors */
+  --ink: #292222;
+  --muted: #706963;
+  --line: #e5ddd2;
+  --copy-on-dark: #e4d8d7;
+  --copy-on-dark-muted: #cbbcc0;
+
+  /* Translucent borders and overlays */
+  --border-on-dark-subtle: rgb(255 255 255 / 15%);
+  --border-on-dark: rgb(255 255 255 / 25%);
+  --border-on-dark-strong: rgb(255 255 255 / 40%);
+  --overlay: rgb(29 13 19 / 72%);
+  --overlay-strong: rgb(22 9 14 / 86%);
+  --photo-overlay: rgb(30 13 18 / 68%);
+  --shadow-brand: rgb(50 16 27 / 19%);
+
+  /* Shared layout and type */
+  --shell: 1280px;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", Arial, sans-serif;
+  --space-section: clamp(3.5rem, 7vw, 6.5rem);
+  --space-content: clamp(2.75rem, 5vw, 4.5rem);
+}

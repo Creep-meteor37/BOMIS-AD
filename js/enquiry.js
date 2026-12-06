@@ -1,0 +1,1 @@
+(()=>{const d=document.querySelector("#enquiry-dialog");if(!d||!d.showModal)return;document.querySelectorAll("[data-enquiry-open]").forEach(b=>b.addEventListener("click",()=>d.showModal()));d.querySelectorAll("[data-enquiry-close]").forEach(b=>b.addEventListener("click",()=>d.close()));d.addEventListener("click",e=>{if(e.target===d)d.close()})})();

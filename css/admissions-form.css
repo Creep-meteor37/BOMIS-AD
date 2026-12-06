@@ -1,0 +1,54 @@
+/* Admissions enquiry form */
+.admissions-enquiry{margin-top:clamp(46px,7vw,82px);padding:clamp(25px,5vw,58px);border-top:3px solid var(--orange);background:var(--ivory);scroll-margin-top:28px}
+.admissions-enquiry-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.62fr);gap:30px;align-items:end;margin-bottom:31px}
+.admissions-enquiry-heading h2{max-width:600px;margin:0 0 10px;color:var(--burgundy);font:500 clamp(2rem,4vw,3.2rem)/1.08 var(--serif);letter-spacing:-.035em}
+.admissions-enquiry-heading .admissions-lede{max-width:600px;margin:0;color:var(--muted);font-size:.93rem;line-height:1.7}
+.admissions-local-note{margin:0;padding:13px 0 13px 17px;border-left:2px solid var(--gold);color:var(--muted);font-size:.78rem;line-height:1.65}
+.admissions-form-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.55fr);gap:clamp(28px,5vw,64px);align-items:start;padding-top:26px;border-top:1px solid var(--line)}
+.admissions-form{display:grid;gap:22px;min-width:0}
+.admissions-form-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.admissions-field{display:grid;align-content:start;gap:8px;min-width:0}
+.admissions-field>span,.admissions-field legend{color:var(--burgundy);font-size:.79rem;font-weight:700}
+.admissions-field input,.admissions-field select,.admissions-field textarea{width:100%;min-height:49px;border:1px solid #cfc5b8;border-radius:0;padding:12px 14px;background:var(--paper);color:var(--ink);font:400 .91rem/1.45 var(--sans)}
+.admissions-field textarea{min-height:116px;resize:vertical}
+.admissions-field input::placeholder,.admissions-field textarea::placeholder{color:#837a72;opacity:1}
+.admissions-field input:focus-visible,.admissions-field select:focus-visible,.admissions-field textarea:focus-visible,.admissions-choice:focus-within,.admissions-consent input:focus-visible{outline:3px solid var(--orange-light);outline-offset:2px;border-color:var(--burgundy)}
+.admissions-fieldset{display:grid;gap:11px;margin:0;border:0;padding:0}
+.admissions-fieldset legend{margin-bottom:10px;padding:0}
+.admissions-field-hint{margin:-4px 0 0;color:var(--muted);font-size:.75rem;line-height:1.5}
+.admissions-choice-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.admissions-choice{display:flex;min-height:47px;align-items:center;justify-content:center;gap:8px;border:1px solid #cfc5b8;padding:9px 12px;background:var(--paper);color:var(--burgundy);font-size:.8rem;font-weight:650;text-align:center;cursor:pointer}
+.admissions-choice:has(input:checked){border-color:var(--burgundy);background:var(--burgundy);color:var(--paper)}
+.admissions-choice input{width:15px;height:15px;margin:0;accent-color:var(--orange)}
+.admissions-choice:has(input:checked) input{accent-color:var(--paper)}
+.admissions-contact-input[hidden],.admissions-nudge[hidden]{display:none}
+.admissions-consent{display:grid;grid-template-columns:19px minmax(0,1fr);align-items:start;gap:10px;max-width:660px;color:var(--muted);font-size:.75rem;line-height:1.6}
+.admissions-consent input{width:17px;height:17px;margin:2px 0 0;accent-color:var(--burgundy)}
+.admissions-form-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+.admissions-form-actions .button{min-height:50px;padding-inline:22px}
+.admissions-form-actions .button:disabled{cursor:wait;opacity:.65}
+.admissions-form-status{min-height:1.5em;margin:0;color:var(--muted);font-size:.82rem;line-height:1.55}
+.admissions-form-status[data-state=success]{color:#285a3a;font-weight:650}
+.admissions-form-status[data-state=error]{color:#8d2c20;font-weight:650}
+.admissions-form-aside{padding-top:2px}
+.admissions-form-aside .eyebrow{margin-bottom:11px}
+.admissions-form-aside h3{margin:0 0 11px;color:var(--burgundy);font:500 1.55rem/1.2 var(--serif)}
+.admissions-form-aside>p:not(.eyebrow){margin:0;color:var(--muted);font-size:.82rem;line-height:1.7}
+.admissions-direct-contact{display:grid;gap:8px;margin-top:20px;padding-top:17px;border-top:1px solid var(--line)}
+.admissions-direct-contact a{width:fit-content;color:var(--burgundy);font-size:.81rem;font-weight:650;text-decoration-thickness:1px;text-underline-offset:3px}
+.admissions-honeypot{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+.admissions-nudge{position:fixed;z-index:20;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));width:min(390px,calc(100vw - 32px));display:grid;grid-template-columns:minmax(0,1fr) 36px;gap:10px 16px;align-items:start;border:1px solid var(--gold);border-top:3px solid var(--orange);padding:20px 17px 18px 20px;background:var(--paper);color:var(--ink);box-shadow:0 15px 45px rgb(30 13 18 / 18%);opacity:0;pointer-events:none;transform:translateY(22px);transition:opacity 260ms ease,transform 260ms ease}
+.admissions-nudge.is-visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.admissions-nudge.is-leaving{opacity:0;pointer-events:none;transform:translateY(16px)}
+.admissions-nudge-copy{grid-column:1}
+.admissions-nudge-copy .eyebrow{margin:0 0 6px}
+.admissions-nudge-copy h2{margin:0 0 6px;color:var(--burgundy);font:500 1.3rem/1.2 var(--serif)}
+.admissions-nudge-copy p:last-child{margin:0;color:var(--muted);font-size:.78rem;line-height:1.55}
+.admissions-nudge-close{grid-column:2;grid-row:1;width:36px;height:36px;border:1px solid var(--line);background:transparent;color:var(--burgundy);font:400 1.4rem/1 var(--sans);cursor:pointer}
+.admissions-nudge-close:hover{border-color:var(--burgundy)}
+.admissions-nudge-link{grid-column:1/-1;width:fit-content;border-bottom:1px solid var(--gold);padding-bottom:4px;color:var(--burgundy);font-size:.78rem;font-weight:700;text-decoration:none}
+.admissions-nudge-close:focus-visible,.admissions-nudge-link:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media(max-width:820px){.admissions-enquiry-heading{grid-template-columns:minmax(0,1fr);gap:17px}.admissions-local-note{max-width:650px}.admissions-form-layout{grid-template-columns:minmax(0,1fr);gap:28px}.admissions-form-aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;padding-top:20px;border-top:1px solid var(--line)}.admissions-form-aside .eyebrow{grid-column:1/-1;margin:0}.admissions-form-aside h3{margin:0}.admissions-form-aside>p:not(.eyebrow){grid-column:2;grid-row:2}.admissions-direct-contact{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px}}
+@media(max-width:560px){.admissions-enquiry{margin-top:44px;padding:24px 19px}.admissions-enquiry-heading{margin-bottom:23px}.admissions-form-layout{gap:24px;padding-top:22px}.admissions-form-fields{grid-template-columns:minmax(0,1fr);gap:17px}.admissions-choice-row{grid-template-columns:minmax(0,1fr);gap:7px}.admissions-choice{justify-content:flex-start;min-height:43px;padding-inline:13px}.admissions-form-aside{grid-template-columns:minmax(0,1fr);gap:9px}.admissions-form-aside .eyebrow,.admissions-form-aside>p:not(.eyebrow),.admissions-direct-contact{grid-column:1;grid-row:auto}.admissions-direct-contact{grid-template-columns:minmax(0,1fr);margin-top:8px}.admissions-form-actions{align-items:stretch;flex-direction:column}.admissions-form-actions .button{width:100%}.admissions-nudge{right:12px;bottom:max(12px,env(safe-area-inset-bottom));width:calc(100vw - 24px)}}
+@media(prefers-reduced-motion:reduce){.admissions-nudge{transition:none}}
+

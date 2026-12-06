@@ -1,0 +1,12 @@
+{
+  "name": "bomis-sambalpur-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node js/preview-server.js 4173",
+    "start:api": "node js/preview-server.js 4173"
+  },
+  "dependencies": {
+    "mongodb": "^7.9.0"
+  }
+}
