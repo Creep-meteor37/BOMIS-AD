@@ -130,8 +130,8 @@
 }
 
 .person-card-leadership {
-  grid-template-columns: 178px minmax(0, 1fr);
-  min-height: 190px;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
 }
 
 .person-photo {
@@ -257,7 +257,8 @@
   }
 
   .person-card-leadership {
-    grid-template-columns: 150px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
   }
 
   .people-grid {
@@ -302,8 +303,8 @@
   }
 
   .person-card-leadership {
-    grid-template-columns: 118px minmax(0, 1fr);
-    min-height: 150px;
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
   }
 
   .person-card-team {
@@ -334,7 +335,8 @@
 
 @media (max-width: 360px) {
   .person-card-leadership {
-    grid-template-columns: 92px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
   }
 
   .person-details,
