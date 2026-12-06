@@ -9,7 +9,7 @@
   const emailPanel = form.querySelector("[data-contact-panel='email']");
   const phoneInput = form.querySelector("[name='phone']");
   const emailInput = form.querySelector("[name='email']");
-  const endpoint = form.dataset.apiUrl || "http://127.0.0.1:4173/api/admissions";
+  const supabaseConfig = window.BOMIS_SUPABASE;
 
   function updateContactChoice() {
     const selected = choices.find((choice) => choice.checked)?.value || "none";
@@ -53,10 +53,33 @@
     status.textContent = "Recording your enquiry.";
 
     try {
-      const response = await fetch(endpoint, {
+      if (payload.website) {
+        form.reset();
+        updateContactChoice();
+        status.dataset.state = "success";
+        status.textContent = "Thank you. Your enquiry has been recorded.";
+        return;
+      }
+      if (!supabaseConfig?.url || !supabaseConfig?.publishableKey) {
+        throw new Error("The enquiry form is not connected yet. Please call or email admissions.");
+      }
+
+      const response = await fetch(`${supabaseConfig.url}/rest/v1/admission_enquiries`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+        headers: {
+          "Content-Type": "application/json",
+          apikey: supabaseConfig.publishableKey,
+          Prefer: "return=minimal",
+        },
+        body: JSON.stringify({
+          guardian_name: payload.guardianName,
+          grade_of_interest: payload.gradeOfInterest,
+          contact_method: payload.contactMethod,
+          phone: payload.phone || null,
+          email: payload.email || null,
+          message: payload.message || null,
+          consent: payload.consent,
+        }),
       });
       const result = await response.json().catch(() => ({}));
       if (!response.ok) {
