@@ -130,10 +130,26 @@
 }
 
 .person-card-leadership {
-  grid-template-columns: minmax(0, 1fr);
-  min-height: 0;
+  grid-template-columns: clamp(80px, 24vw, 150px) minmax(0, 1fr);
+  min-height: clamp(130px, 36vw, 160px);
 }
 
+.person-portrait-space {
+  position: relative;
+  min-width: 0;
+  min-height: 100%;
+  border-right: 1px solid var(--line);
+  background: var(--ivory);
+  pointer-events: none;
+  user-select: none;
+}
+
+.person-portrait-space::before {
+  position: absolute;
+  inset: 10px;
+  content: "";
+  border: 1px solid #4b172526;
+}
 .person-photo {
   position: relative;
   min-height: 100%;
@@ -257,8 +273,8 @@
   }
 
   .person-card-leadership {
-    grid-template-columns: minmax(0, 1fr);
-    min-height: 0;
+    grid-template-columns: clamp(80px, 24vw, 150px) minmax(0, 1fr);
+    min-height: clamp(130px, 36vw, 160px);
   }
 
   .people-grid {
@@ -303,8 +319,8 @@
   }
 
   .person-card-leadership {
-    grid-template-columns: minmax(0, 1fr);
-    min-height: 0;
+    grid-template-columns: clamp(80px, 24vw, 150px) minmax(0, 1fr);
+    min-height: clamp(130px, 36vw, 160px);
   }
 
   .person-card-team {
@@ -335,8 +351,8 @@
 
 @media (max-width: 360px) {
   .person-card-leadership {
-    grid-template-columns: minmax(0, 1fr);
-    min-height: 0;
+    grid-template-columns: clamp(80px, 24vw, 150px) minmax(0, 1fr);
+    min-height: clamp(130px, 36vw, 160px);
   }
 
   .person-details,
