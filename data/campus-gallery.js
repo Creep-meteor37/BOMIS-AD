@@ -87,8 +87,8 @@ window.BOMIS_GALLERY_PHOTOS = [
   },
   {
     "src": "../assets/images/gallery/classroom-02.jpg",
-    "alt": "Photograph of Classroom at the school.",
-    "caption": "Classroom"
+    "alt": "Tables and seating inside the student dining area.",
+    "caption": "Student dining area"
   },
   {
     "src": "../assets/images/gallery/classroom-discussion-01.jpg",
@@ -187,13 +187,13 @@ window.BOMIS_GALLERY_PHOTOS = [
   },
   {
     "src": "../assets/images/gallery/school-activity-01.jpg",
-    "alt": "Photograph of School activity at the school.",
-    "caption": "School activity"
+    "alt": "Students visiting a Gaushala during a school field trip.",
+    "caption": "Gaushala field trip"
   },
   {
     "src": "../assets/images/gallery/school-activity-02.jpg",
-    "alt": "Photograph of School activity at the school.",
-    "caption": "School activity"
+    "alt": "Students observing cattle during a visit to a Gaushala.",
+    "caption": "Gaushala field trip"
   },
   {
     "src": "../assets/images/gallery/school-gathering-01.jpg",
