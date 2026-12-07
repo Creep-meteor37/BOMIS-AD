@@ -15,10 +15,11 @@
       button.setAttribute("aria-label", "Open photo: " + photo.caption);
 
       const image = document.createElement("img");
-      image.src = photo.src;
-      image.alt = photo.alt;
       image.loading = "lazy";
       image.decoding = "async";
+      image.fetchPriority = "low";
+      image.alt = photo.alt;
+      image.src = photo.src;
       button.append(image);
 
       const caption = document.createElement("figcaption");
