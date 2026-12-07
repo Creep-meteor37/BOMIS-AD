@@ -1,260 +1,275 @@
 (() => {
-  const form = document.querySelector("[data-questionnaire-form]");
+  const root = document.querySelector("[data-questionnaire]");
+  if (!root) return;
 
-  if (!form) {
-    return;
-  }
+  const topicList = root.querySelector("[data-questionnaire-topics]");
+  const questionList = root.querySelector("[data-questionnaire-questions]");
+  const answerPanel = root.querySelector("[data-questionnaire-result]");
+  const answerTopic = root.querySelector("[data-questionnaire-topic]");
+  const answerHeading = root.querySelector("[data-questionnaire-heading]");
+  const answerCopy = root.querySelector("[data-questionnaire-copy]");
+  const answerLink = root.querySelector("[data-questionnaire-link]");
 
-  const topicSelect = form.querySelector("#questionnaire-topic");
-  const questionSelect = form.querySelector("#questionnaire-question");
-  const resultPanel = document.querySelector("[data-questionnaire-result]");
-  const resultTopic = resultPanel.querySelector("[data-questionnaire-topic]");
-  const resultHeading = resultPanel.querySelector("[data-questionnaire-heading]");
-  const resultCopy = resultPanel.querySelector("[data-questionnaire-copy]");
-  const resultLink = resultPanel.querySelector("[data-questionnaire-link]");
-
-  const topics = {
-    admissions: {
+  const topics = [
+    {
+      id: "admissions",
       label: "Admissions",
       questions: [
         {
-          id: "current-classes",
-          question: "Which grades are currently running?",
+          question: "Which grades are open now?",
           heading: "Classes currently run through Grade 8",
-          answer: "The school currently operates through Grade 8.",
-          href: "academics.html",
-          link: "See current academic information",
+          answer: "The school currently operates through Grade 8. Contact admissions for the latest information about joining.",
+          href: "#admissions-contact",
+          link: "Contact the admissions team",
         },
         {
-          id: "future-grade-plans",
-          question: "When are admissions planned for Grades 9 and 11?",
-          heading: "Planned senior-grade timeline",
-          answer:
-            "The school currently operates through Grade 8. Admissions for Grades 9 and 11 are planned to open in 2027; Grades 10 and 12 are planned for the 2028–2029 session.",
+          question: "What is planned for higher grades?",
+          heading: "A phased plan for higher grades",
+          answer: "Admissions for Grades 9 and 11 are planned for 2027. Grades 10 and 12 are planned for the 2028–2029 session.",
           href: "about.html",
-          link: "See the grade roadmap",
+          link: "Read about the school",
         },
         {
-          id: "admissions-contact",
-          question: "How can I contact admissions?",
-          heading: "Contact admissions",
-          answer:
-            "Call +91 83199 21338 or +91-9403891131, or email admissions.sambalpur@birlaopenminds.com.",
-          href: "#admissions-contact",
-          link: "View admissions contact details",
-        },
-        {
-          id: "admissions-details",
-          question: "Where can I ask about fees, documents, or eligibility?",
+          question: "Where can I ask about fees or the process?",
           heading: "Ask admissions directly",
-          answer:
-            "Call or email admissions with questions about fees, eligibility, required documents, or timelines.",
+          answer: "The admissions team can answer questions about fees, eligibility, documents and the current process.",
           href: "#admissions-contact",
-          link: "Contact admissions",
+          link: "Call or email admissions",
         },
       ],
     },
-    academics: {
-      label: "Academics and classes",
+    {
+      id: "academics",
+      label: "Academics",
       questions: [
         {
-          id: "curriculum",
-          question: "Which curriculum does the school follow?",
-          heading: "CBSE guidelines",
-          answer: "The school follows CBSE guidelines.",
+          question: "Which curriculum and books are used?",
+          heading: "CBSE guidelines and school books",
+          answer: "The school follows CBSE guidelines and uses its own school books. Classes currently run through Grade 8.",
           href: "academics.html",
           link: "Explore academics",
         },
         {
-          id: "current-classes",
-          question: "Which grades are currently running?",
-          heading: "Classes currently run through Grade 8",
-          answer: "The school currently operates through Grade 8.",
+          question: "What do students explore beyond core lessons?",
+          heading: "Learning for life",
+          answer: "From Grade 1, students explore Soul Science and Financial Literacy. The school also has dedicated personality-development sessions focused on everyday values, communication and public speaking.",
           href: "academics.html",
-          link: "See current academic information",
+          link: "See the academic approach",
         },
         {
-          id: "school-books",
-          question: "Which books does the school use?",
-          heading: "School books",
-          answer: "The school uses its own school books.",
+          question: "How do robotics lessons work?",
+          heading: "Ideas made practical",
+          answer: "Junior lessons use clear models such as input-process-output, while older students progress to coding such as MicroPython. Every topic includes practical work, helping students explore how machines and robots function.",
           href: "academics.html",
           link: "Explore academics",
         },
+        {
+          question: "What else shapes the school day?",
+          heading: "A considered mix of learning",
+          answer: "Alongside academic periods, students have a daily sports hour and activity periods that include areas such as dance, music, ICT, robotics, Soul Science, Financial Literacy, personality development and CCA.",
+          href: "student-life.html",
+          link: "Explore sports and activities",
+        },
       ],
     },
-    facilities: {
-      label: "Facilities and meals",
+    {
+      id: "facilities",
+      label: "Facilities",
       questions: [
         {
-          id: "campus-facilities",
-          question: "Which learning spaces and facilities are available?",
-          heading: "Learning and campus spaces",
-          answer:
-            "Facilities include air-conditioned smart classrooms, robotics and composite science labs, dedicated spaces for music and dance, sports equipment, a pickleball and sports court, and a student mess.",
+          question: "What supports learning in classrooms?",
+          heading: "Classrooms designed for lessons",
+          answer: "Classrooms have air conditioning, smart boards and UPS systems. Generators are available on campus, and teachers use presentations to support their lessons.",
           href: "campus.html",
           link: "Explore school facilities",
         },
         {
-          id: "classroom-technology",
-          question: "What supports learning in the classrooms?",
-          heading: "Classroom technology and power backup",
-          answer:
-            "Classrooms are air-conditioned and have smart boards and UPS systems to support lessons through power interruptions. Generators are available, and every teacher uses presentation slides to make concepts easier to follow.",
+          question: "Which learning and activity spaces are there?",
+          heading: "Spaces for different kinds of learning",
+          answer: "The campus includes robotics and composite science labs, music and dance rooms, a sports room, courts, a large playing ground and an amphitheatre.",
           href: "campus.html",
-          link: "Explore classroom facilities",
+          link: "View campus spaces",
         },
         {
-          id: "music-sports-rooms",
-          question: "What is available for music, dance and sport?",
-          heading: "Music, dance and sports facilities",
-          answer:
-            "The campus has dedicated spaces for music and dance, an indoor sports room, and outdoor courts and playing grounds for a range of activities.",
-          href: "campus.html",
-          link: "Explore activity spaces",
-        },
-        {
-          id: "student-meals",
-          question: "What meals can students have at school?",
-          heading: "Breakfast and lunch",
-          answer:
-            "The school has a mess for students who want breakfast and lunch at school.",
+          question: "Can students have meals at school?",
+          heading: "Breakfast and lunch on campus",
+          answer: "A student mess is available for students who wish to have breakfast and lunch at school.",
           href: "campus.html",
           link: "See campus facilities",
         },
       ],
     },
-    sports: {
-      label: "Sports, activities and trips",
+    {
+      id: "sports",
+      label: "Sports",
       questions: [
         {
-          id: "daily-sports",
-          question: "How much sports time is set aside each day?",
-          heading: "A dedicated sports hour each day",
-          answer:
-            "Students have one dedicated hour for sports every day, guided by professional coaches.",
+          question: "How does the daily sports hour work?",
+          heading: "Powerplay, every school day",
+          answer: "Students from Grades 1 to 8 choose one sport in the morning and play it during a dedicated one-hour Powerplay, guided by professional coaches from sports academies in Sambalpur.",
           href: "student-life.html",
           link: "Explore sports and activities",
         },
         {
-          id: "sports-court",
-          question: "Which sports court is on campus?",
-          heading: "Pickleball and sports court",
-          answer: "The campus has a pickleball and sports court.",
+          question: "Which sports can students choose?",
+          heading: "A varied choice of sports",
+          answer: "The current choices include karate, skating, badminton, cricket, basketball and football.",
+          href: "student-life.html",
+          link: "See sports and activities",
+        },
+        {
+          question: "What outdoor sports spaces are on campus?",
+          heading: "Room to play and gather",
+          answer: "Outdoor spaces include basketball, handball and pickleball courts, a large playing ground and an amphitheatre. A sports complex is also part of the school's plans for next year.",
           href: "campus.html",
-          link: "See campus facilities",
+          link: "Explore campus facilities",
+        },
+      ],
+    },
+    {
+      id: "trips",
+      label: "Trips & events",
+      questions: [
+        {
+          question: "What kinds of trips are part of school life?",
+          heading: "Learning beyond the campus",
+          answer: "Students have visited a gaushala in Sambalpur. A visit to the Sambalpur Zoo and an Ooty trip for senior students are among the ideas being planned.",
+          href: "student-life.html",
+          link: "Explore school life",
         },
         {
-          id: "field-trips",
-          question: "Which field trips have happened or are being considered?",
-          heading: "A past visit and possible trips",
-          answer:
-            "Students have visited a gaushala in Sambalpur. A possible Sambalpur Zoo visit and a December trip to Ooty for senior students are still being explored.",
-          href: "student-life.html#school-trips",
-          link: "Explore field trips",
-        },
-        {
-          id: "school-events",
-          question: "Are events held at the school?",
-          heading: "Events at school",
-          answer: "Events are held at the school.",
+          question: "Are events held at school?",
+          heading: "School events and activities",
+          answer: "Events are held at the school, alongside sports and activity periods during the school day.",
           href: "student-life.html",
           link: "Explore sports and activities",
         },
       ],
     },
-    people: {
-      label: "Leadership and teachers",
+    {
+      id: "people",
+      label: "Leadership",
       questions: [
         {
-          id: "school-leadership",
-          question: "Who are the school leaders?",
+          question: "Who leads the school?",
           heading: "School leadership",
-          answer:
-            "Nutan Gawde is Principal, Manoj Badhei is Vice Principal, and Kamakhya Singh is Academic Coordinator.",
+          answer: "Nutan Gawde is the Principal, Manoj Badhei is the Vice Principal, and Kamakhya Singh is the Academic Coordinator.",
           href: "leadership.html",
-          link: "Meet school leadership and teachers",
+          link: "View leadership and team",
         },
         {
-          id: "teaching-team",
-          question: "Where can I find teaching-team details?",
+          question: "Where can I find the teaching team?",
           heading: "Leadership and teaching team",
-          answer:
-            "The Leadership page introduces the school leaders and some members of the teaching team.",
+          answer: "The Leadership page introduces the school leadership and teaching team.",
           href: "leadership.html",
-          link: "View the Leadership page",
+          link: "Visit the Leadership page",
         },
       ],
     },
-    location: {
-      label: "Location and contact",
+    {
+      id: "contact",
+      label: "Contact",
       questions: [
         {
-          id: "school-location",
           question: "Where is the school located?",
-          heading: "Canal Road, Sambalpur",
-          answer:
-            "Birla Open Minds International School is located by Canal Road, Bhalubahal, Sason, Sambalpur, Odisha.",
+          heading: "By Canal Road in Sambalpur",
+          answer: "Birla Open Minds International School is on Canal Road, Bhalubahal, Sason, Sambalpur, Odisha.",
           href: "contact.html",
-          link: "View contact and location details",
+          link: "View location and contact details",
         },
         {
-          id: "school-contact",
           question: "How can I contact the school?",
-          heading: "Phone and email",
-          answer:
-            "Call +91 83199 21338 or +91-9403891131, or email admissions.sambalpur@birlaopenminds.com.",
+          heading: "Phone and admissions email",
+          answer: "Call +91 83199 21338 or +91-9403891131, or email admissions.sambalpur@birlaopenminds.com.",
           href: "contact.html",
-          link: "View contact details",
+          link: "See contact details",
         },
       ],
     },
-  };
+    {
+      id: "reviews",
+      label: "Reviews",
+      questions: [
+        {
+          question: "Where can I read or leave a review?",
+          heading: "Reviews on Google",
+          answer: "Open the Reviews page to visit the school's Google review profile.",
+          href: "reviews.html",
+          link: "Go to Reviews",
+        },
+      ],
+    },
+  ];
 
-  function clearResult() {
-    resultPanel.hidden = true;
+  const activeTopicId = "admissions";
+
+  function clearAnswer() {
+    answerPanel.hidden = true;
   }
 
-  topicSelect.addEventListener("change", () => {
-    const topic = topics[topicSelect.value];
+  function createButton(className, label, index) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = className;
 
-    questionSelect.replaceChildren(new Option("Choose a question", ""));
-    questionSelect.disabled = !topic;
-    clearResult();
+    const number = document.createElement("span");
+    number.className = className.includes("topic")
+      ? "questionnaire-topic-index"
+      : "questionnaire-question-index";
+    number.setAttribute("aria-hidden", "true");
+    number.textContent = String(index + 1).padStart(2, "0");
 
-    if (!topic) {
-      return;
-    }
+    const text = document.createElement("span");
+    text.textContent = label;
 
-    topic.questions.forEach((item) => {
-      const option = new Option(item.question, item.id);
-      questionSelect.add(option);
+    button.append(number, text);
+    return button;
+  }
+
+  function showAnswer(topic, item, selectedButton, questionButtons) {
+    questionButtons.forEach((button) => {
+      button.setAttribute("aria-pressed", String(button === selectedButton));
     });
-  });
 
-  questionSelect.addEventListener("change", clearResult);
-
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const topic = topics[topicSelect.value];
-    const answer = topic?.questions.find(
-      (item) => item.id === questionSelect.value,
-    );
-
-    if (!answer) {
-      clearResult();
-      return;
-    }
-
-    resultTopic.textContent = topic.label;
-    resultHeading.textContent = answer.heading;
-    resultCopy.textContent = answer.answer;
-    resultLink.href = answer.href;
-    resultLink.textContent = answer.link;
-    resultPanel.hidden = false;
+    answerTopic.textContent = topic.label;
+    answerHeading.textContent = item.heading;
+    answerCopy.textContent = item.answer;
+    answerLink.href = item.href;
+    answerLink.textContent = item.link;
+    answerPanel.hidden = false;
     window.BomisHaptics?.confirm();
+  }
+
+  function selectTopic(topic) {
+    clearAnswer();
+
+    Array.from(topicList.children).forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.topicId === topic.id));
+    });
+
+    questionList.setAttribute("aria-label", topic.label + " questions");
+    questionList.replaceChildren();
+
+    const questionButtons = topic.questions.map((item, index) => {
+      const button = createButton("questionnaire-question-button", item.question, index);
+      button.setAttribute("aria-pressed", "false");
+      button.addEventListener("click", () => {
+        showAnswer(topic, item, button, questionButtons);
+      });
+      return button;
+    });
+
+    questionList.append(...questionButtons);
+  }
+
+  topics.forEach((topic, index) => {
+    const button = createButton("questionnaire-topic-button", topic.label, index);
+    button.dataset.topicId = topic.id;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => selectTopic(topic));
+    topicList.append(button);
   });
+
+  const initialTopic = topics.find((topic) => topic.id === activeTopicId);
+  if (initialTopic) selectTopic(initialTopic);
 })();
-
-

@@ -79,52 +79,36 @@
     <button class="admissions-nudge-close" type="button" data-nudge-close aria-label="Close admissions prompt">×</button>
     <a class="admissions-nudge-link" href="#admissions-enquiry" data-nudge-link>Write an enquiry</a>
   </aside>
-  <section class="questionnaire-panel" id="school-questionnaire" aria-labelledby="questionnaire-title">
-    <div class="questionnaire-intro">
-      <p class="eyebrow">A direct answer guide</p>
-      <h2 id="questionnaire-title">What would you like to know?</h2>
-      <p>Choose a topic, then a question. You’ll get one concise answer and a link to the right page.</p>
-    </div>
+  <section class="questionnaire-panel" id="school-questionnaire" aria-labelledby="questionnaire-title" data-questionnaire>
+  <header class="questionnaire-intro">
+    <p class="eyebrow">A clear place to start</p>
+    <h2 id="questionnaire-title">What would you like to know?</h2>
+    <p>Choose a topic and a question for a short answer, then follow the link for more detail.</p>
+  </header>
+
+  <div class="questionnaire-layout">
+    <nav class="questionnaire-topics" aria-label="Question topics">
+      <p class="questionnaire-step">01 <span>Choose a topic</span></p>
+      <div class="questionnaire-topic-list" data-questionnaire-topics role="group" aria-label="Topics"></div>
+    </nav>
 
     <div class="questionnaire-main">
-      <form class="questionnaire-form" data-questionnaire-form>
-        <div class="questionnaire-fields">
-          <label class="questionnaire-field" for="questionnaire-topic">
-            <span>1. Choose a topic</span>
-            <select id="questionnaire-topic" name="topic" required>
-              <option value="">Select a topic</option>
-              <option value="admissions">Admissions</option>
-              <option value="academics">Academics and classes</option>
-              <option value="facilities">Facilities and meals</option>
-              <option value="sports">Sports, activities and trips</option>
-              <option value="people">Leadership and teachers</option>
-              <option value="location">Location and contact</option>
-            </select>
-          </label>
+      <p class="questionnaire-step">02 <span>Choose a question</span></p>
+      <div class="questionnaire-question-list" data-questionnaire-questions role="group" aria-label="Questions"></div>
 
-          <label class="questionnaire-field" for="questionnaire-question">
-            <span>2. Choose a question</span>
-            <select id="questionnaire-question" name="question" required disabled>
-              <option value="">Choose a topic first</option>
-            </select>
-          </label>
-        </div>
-
-        <button class="button button-light questionnaire-submit" type="submit">Show my answer</button>
-      </form>
-
-      <div class="questionnaire-answer" data-questionnaire-result role="region" aria-live="polite" aria-atomic="true" aria-label="Answer to your question" hidden>
+      <article class="questionnaire-answer" data-questionnaire-result role="region" aria-live="polite" aria-atomic="true" aria-label="Answer" hidden>
         <p class="eyebrow" data-questionnaire-topic></p>
         <h3 data-questionnaire-heading></h3>
         <p data-questionnaire-copy></p>
         <a class="text-link" data-questionnaire-link></a>
-      </div>
-
-      <noscript>
-        <p class="questionnaire-noscript">For help, call <a href="tel:+918319921338">+91 83199 21338</a> or email <a href="mailto:admissions.sambalpur@birlaopenminds.com">admissions.sambalpur@birlaopenminds.com</a>.</p>
-      </noscript>
+      </article>
     </div>
-  </section>
+  </div>
+
+  <noscript>
+    <p class="questionnaire-noscript">For help, call <a href="tel:+918319921338">+91 83199 21338</a> or email <a href="mailto:admissions.sambalpur@birlaopenminds.com">admissions.sambalpur@birlaopenminds.com</a>.</p>
+  </noscript>
+</section>
 </div></section></main><footer class="site-footer"><div class="shell footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="../assets/branding/bomis-school-logo.svg" alt="" width="48" height="48"><span class="brand-name">Birla Open Minds <small>International School · Sambalpur</small></span></a><div class="footer-contact"><span class="footer-label">Find us</span><p>Canal Road, Bhalubahal, Sason,<br>Sambalpur, Odisha</p></div><div class="footer-contact"><span class="footer-label">Admissions</span><p><a href="tel:+918319921338">+91 83199 21338</a><br><a href="tel:+919403891131">+91-9403891131</a><br><a href="mailto:admissions.sambalpur@birlaopenminds.com">Email admissions</a></p></div><nav class="footer-contact footer-platforms" aria-label="Other platforms to find us"><span class="footer-label">Other platforms to find us</span><ul class="footer-platform-links"><li><a href="https://www.instagram.com/bomissambalpur" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.facebook.com/bomissambalpur/" target="_blank" rel="noopener noreferrer">Facebook</a></li><li><a href="https://www.linkedin.com/company/bomissambalpur" target="_blank" rel="noopener noreferrer">LinkedIn</a></li></ul></nav></div><div class="shell footer-bottom"><span>Birla Open Minds International School, Sambalpur</span></div></footer><dialog class="contact-dialog" id="enquiry-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" data-enquiry-close>Close</button><p class="eyebrow">Admissions</p><h2 id="dialog-title">Talk with the school</h2><p>Contact admissions by phone or email.</p><div class="dialog-links"><a href="tel:+918319921338">Call +91 83199 21338</a><a href="tel:+919403891131">Call +91-9403891131</a><a href="mailto:admissions.sambalpur@birlaopenminds.com">Email admissions</a></div></dialog><script src="../js/navigation.js" defer></script><script src="../js/main.js" defer></script><script src="../js/motion.js" defer></script><script src="../js/enquiry.js" defer></script>
   <script src="../js/haptics.js" defer></script><script src="../js/questionnaire.js" defer></script><script src="../js/supabase-config.js" defer></script><script src="../js/admissions-form.js" defer></script></body></html>
 
