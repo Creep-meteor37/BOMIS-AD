@@ -1135,3 +1135,44 @@
     padding: 14px 0;
   }
 }
+
+.contact-map-section {
+  padding-block: 0 clamp(4rem, 7vw, 5.5rem);
+}
+
+.contact-map-visual {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--orange);
+  background: var(--ivory);
+}
+
+.contact-map-visual iframe {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 44vw, 460px);
+  border: 0;
+}
+
+.contact-map-open {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+}
+
+.contact-map-open:focus-visible {
+  outline: 4px solid var(--orange);
+  outline-offset: -4px;
+}
+
+@media (max-width: 650px) {
+  .contact-map-section {
+    padding-bottom: 3.5rem;
+  }
+
+  .contact-map-visual iframe {
+    height: 320px;
+  }
+}
