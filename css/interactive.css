@@ -115,71 +115,6 @@
   font-size: 0.8rem;
 }
 
-.postcard-section {
-  margin-top: 70px;
-  border-top: 2px solid var(--orange);
-  padding: clamp(22px, 4vw, 34px);
-  background: var(--ivory-warm);
-  color: var(--ink);
-}
-
-.postcard-section h2 {
-  color: var(--burgundy);
-  font-size: 2.2rem;
-}
-
-.postcard-section > p {
-  color: var(--muted);
-}
-
-.postcard-controls {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  max-width: 760px;
-  margin: 20px 0;
-}
-
-.postcard-controls label {
-  display: block;
-  margin-bottom: 6px;
-  color: var(--burgundy);
-  font-size: 0.76rem;
-  font-weight: 600;
-}
-
-.postcard-controls select,
-.postcard-controls input {
-  width: 100%;
-  min-height: 48px;
-  border: 1px solid var(--gold);
-  padding: 10px 12px;
-  background: var(--paper);
-  color: var(--ink);
-  font: 400 0.86rem / 1.4 var(--sans);
-}
-
-.postcard-hint {
-  margin-top: 7px;
-  color: var(--muted);
-  font-size: 0.76rem !important;
-}
-
-.postcard-canvas {
-  display: block;
-  width: min(100%, 720px);
-  height: auto;
-  margin: 20px 0;
-  border: 1px solid var(--line);
-  background: var(--ivory);
-}
-
-.postcard-status {
-  min-height: 1.5em;
-  color: var(--orange-ink);
-  font-size: 0.8rem;
-}
-
 @keyframes capsule-pop {
   from {
     transform: translateY(7px);
@@ -201,8 +136,7 @@
     padding: 22px;
   }
 
-  .interest-list,
-  .postcard-controls {
+  .interest-list {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -211,21 +145,12 @@
   .playful-card {
     padding: 18px;
   }
-
-  .postcard-section {
-    padding: 20px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .capsule-result.is-open {
     animation: none;
   }
-}
-.postcard-section .button-outline-light {
-  border-color: var(--orange);
-  background: var(--orange);
-  color: var(--black);
 }
 
 /* Keep the expanded trail chooser compact on touch screens. */
