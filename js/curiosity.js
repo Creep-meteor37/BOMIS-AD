@@ -14,7 +14,7 @@
     { category: "Campus life", text: "A student mess is available for breakfast and lunch at school.", href: "campus.html", label: "Explore facilities" },
     { category: "Sports", text: "Students in Grades 1–8 choose one sport for the daily one-hour Powerplay.", href: "student-life.html", label: "Explore sports and activities" },
     { category: "Sports", text: "Powerplay choices include karate, skating, badminton, cricket, basketball and football, guided by professional coaches.", href: "student-life.html", label: "Explore sports and activities" },
-    { category: "School trips", text: "Students have visited a gaushala in Sambalpur. Visits to the zoo and Ooty have been discussed as possible trips.", href: "student-life.html#school-trips", label: "Explore school trips" },
+    { category: "School trips", text: "Students have visited a gaushala in Sambalpur. Visits to the zoo and Kolkata have been discussed as possible trips.", href: "student-life.html#school-trips", label: "Explore school trips" },
     { category: "Location", text: "The school is by Canal Road in Bhalubahal, Sason, Sambalpur, Odisha.", href: "contact.html", label: "View location and contact" }
   ];
 

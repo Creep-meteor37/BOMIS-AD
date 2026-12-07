@@ -1178,3 +1178,33 @@
   font-size: 0.66rem;
   letter-spacing: 0.035em;
 }
+.content-grid:has(.contact-map-card) {
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+  gap: clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+
+.contact-map-card {
+  width: 100%;
+  aspect-ratio: 1;
+  margin: 8px 0 0 auto;
+  overflow: hidden;
+}
+
+.contact-map-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 760px) {
+  .content-grid:has(.contact-map-card) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-map-card {
+    width: min(100%, 380px);
+    margin: 24px auto 0;
+  }
+}

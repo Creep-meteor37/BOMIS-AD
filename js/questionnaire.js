@@ -133,7 +133,7 @@
         {
           question: "What kinds of trips are part of school life?",
           heading: "Learning beyond the campus",
-          answer: "Students have visited a gaushala in Sambalpur. A visit to the Sambalpur Zoo and an Ooty trip for senior students are among the ideas being planned.",
+          answer: "Students have visited a gaushala in Sambalpur. A visit to the Orphanage and a Kolkata trip for senior students are among the ideas being planned.",
           href: "student-life.html",
           link: "Explore school life",
         },
@@ -153,7 +153,7 @@
         {
           question: "Who leads the school?",
           heading: "School leadership",
-          answer: "Nutan Gawde is the Principal, Manoj Badhei is the Vice Principal, and Kamakhya Singh is the Academic Coordinator.",
+          answer: "Nutan Gawde is the Principal, Manoj Badhei is the Administrator, and Kamakhya Singh is the Academic Coordinator.",
           href: "leadership.html",
           link: "View leadership and team",
         },
