@@ -384,3 +384,163 @@
     font-size: 2.2rem;
   }
 }
+
+
+/* Leadership page refinements */
+.faculty-page {
+  padding-block: clamp(44px, 5.5vw, 72px) 88px;
+}
+
+.faculty-page > .shell {
+  max-width: 1120px;
+}
+
+.faculty-section + .faculty-section {
+  margin-top: clamp(48px, 6vw, 72px);
+}
+
+.faculty-section-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 320px);
+  align-items: end;
+  gap: 28px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+}
+
+.faculty-section-heading h2 {
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  line-height: 1.08;
+}
+
+.faculty-section-heading > p {
+  max-width: 320px;
+  line-height: 1.65;
+}
+
+.leadership-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.person-card-leadership {
+  grid-template-columns: clamp(88px, 9vw, 112px) minmax(0, 1fr);
+  min-height: 168px;
+}
+
+.person-card-leadership .person-details {
+  padding: 20px 18px;
+}
+
+.person-card-leadership .person-details h3 {
+  font-size: clamp(1.12rem, 1.6vw, 1.35rem);
+  overflow-wrap: anywhere;
+}
+
+.person-card-leadership .person-education {
+  margin-top: 14px;
+}
+
+.director-grid {
+  max-width: 920px;
+  gap: clamp(14px, 2.2vw, 24px);
+}
+
+.director-card {
+  gap: 12px;
+}
+
+.director-portrait {
+  width: min(100%, 160px);
+  aspect-ratio: 4 / 4.6;
+}
+
+.director-card h3 {
+  min-height: 2.2em;
+}
+
+.people-grid {
+  gap: 14px;
+}
+
+.person-card-team {
+  min-height: 142px;
+}
+
+@media (max-width: 900px) {
+  .leadership-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .leadership-list .person-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc((100% - 14px) / 2);
+    justify-self: center;
+  }
+
+  .director-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 650px) {
+  .faculty-page {
+    padding-block: 38px 64px;
+  }
+
+  .faculty-section + .faculty-section {
+    margin-top: 48px;
+  }
+
+  .faculty-section-heading {
+    display: block;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+  }
+
+  .faculty-section-heading > p {
+    margin-top: 10px;
+  }
+
+  .leadership-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .leadership-list .person-card:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: auto;
+    justify-self: stretch;
+  }
+
+  .person-card-leadership {
+    grid-template-columns: 90px minmax(0, 1fr);
+    min-height: 140px;
+  }
+
+  .person-card-leadership .person-details {
+    padding: 16px;
+  }
+
+  .director-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 440px;
+    row-gap: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .person-card-leadership {
+    grid-template-columns: 78px minmax(0, 1fr);
+  }
+
+  .person-card-leadership .person-details {
+    padding: 13px;
+  }
+
+  .person-card-leadership .person-details h3 {
+    font-size: 1.04rem;
+  }
+}
