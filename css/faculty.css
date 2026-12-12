@@ -40,6 +40,10 @@
   border-left: 2px solid var(--orange);
 }
 
+.director-grid + .leadership-list {
+  margin-top: 34px;
+}
+
 .leadership-list {
   display: grid;
   gap: 18px;
@@ -83,6 +87,11 @@
   color: var(--burgundy);
   font: 500 clamp(0.92rem, 1.4vw, 1.12rem) / 1.25 var(--serif);
   text-align: center;
+}
+
+.director-card-name-placeholder {
+  color: var(--muted);
+  font: italic 400 0.9rem / 1.25 var(--serif);
 }
 
 .director-card-open {

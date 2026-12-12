@@ -933,3 +933,10 @@
     min-height: 44px;
   }
 }
+/* Rectangular photo frames that show the complete photograph. */
+.sport-photo img,
+.gallery-open img,
+.facility-fact-image {
+  object-fit: contain;
+  background: var(--ivory-warm);
+}
