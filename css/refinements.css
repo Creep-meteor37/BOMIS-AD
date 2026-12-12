@@ -940,3 +940,15 @@
   object-fit: contain;
   background: var(--ivory-warm);
 }
+
+/* Sports photos use a landscape frame that matches the supplied images. */
+.sport-photo img,
+.sport-photo-placeholder {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.sport-photo img {
+  display: block;
+}
