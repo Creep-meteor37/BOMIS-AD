@@ -17,7 +17,8 @@ window.BOMISFacilityData = Object.freeze([
     category: "Movement",
     title: "Dance room",
     detail: "Dance activities have a dedicated room on campus. Its separate setting provides a focused space for movement and practice.",
-    photoSlot: true
+    imageSrc: "../assets/images/powerplay-web/dance-room-02.jpg",
+    imageAlt: "Students practising dance in the dedicated dance room."
   },
   {
     category: "Sports",

@@ -254,5 +254,80 @@ window.BOMIS_GALLERY_PHOTOS = [
     "src": "../assets/images/gallery/tabletop-activity-01.jpg",
     "alt": "Photograph of Tabletop activity at the school.",
     "caption": "Tabletop activity"
+  },
+  {
+    "src": "../assets/images/powerplay-web/badminton-01.jpg",
+    "alt": "Students practising badminton on the school court.",
+    "caption": "Badminton practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/badminton-08.jpg",
+    "alt": "Students playing badminton on the school court.",
+    "caption": "Badminton practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/badminton-11.jpg",
+    "alt": "Students practising badminton on the school court.",
+    "caption": "Badminton practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/cricket-01.jpg",
+    "alt": "Students practising cricket on campus.",
+    "caption": "Cricket practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/cricket-02.jpg",
+    "alt": "Students playing cricket with a coach on campus.",
+    "caption": "Cricket practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/cricket-04.jpg",
+    "alt": "Students taking part in cricket practice.",
+    "caption": "Cricket practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/dance-room-01.jpg",
+    "alt": "Students practising dance in the dedicated dance room.",
+    "caption": "Dance practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/dance-room-02.jpg",
+    "alt": "Students practising a dance routine with their coach.",
+    "caption": "Dance practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/dance-room-03.jpg",
+    "alt": "Students practising dance together in the dance room.",
+    "caption": "Dance practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/karate-practice-dance-room-01.jpg",
+    "alt": "Students practising karate with a coach in the dance room.",
+    "caption": "Karate practice in the dance room"
+  },
+  {
+    "src": "../assets/images/powerplay-web/karate-practice-dance-room-02.jpg",
+    "alt": "Students practising karate in the dance room.",
+    "caption": "Karate practice in the dance room"
+  },
+  {
+    "src": "../assets/images/powerplay-web/karate-practice-dance-room-05.jpg",
+    "alt": "Students practising karate with their coach in the dance room.",
+    "caption": "Karate practice in the dance room"
+  },
+  {
+    "src": "../assets/images/powerplay-web/skating-02.jpg",
+    "alt": "Students practising skating on the school courts.",
+    "caption": "Skating practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/skating-05.jpg",
+    "alt": "Students skating together on the school court.",
+    "caption": "Skating practice"
+  },
+  {
+    "src": "../assets/images/powerplay-web/skating-09.jpg",
+    "alt": "Students practising skating outdoors on campus.",
+    "caption": "Skating practice"
   }
 ];

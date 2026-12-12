@@ -2,3 +2,6 @@
 .env
 .env.*
 !.env.example
+
+# Keep the large local basketball source video out of GitHub commits.
+/assets/images/Power-play/20261201_121739.mp4
